@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0.1s 极限点击</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">作品集</a>
+      <div class="nav-links">
+        <a href="index.html#projects">返回项目</a>
+        <a href="game.html">小游戏</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="game-page container">
+    <section class="game-title">
+      <p class="eyebrow">Reaction Challenge</p>
+      <h1>0.1s 极限点击</h1>
+      <p>红色圆点出现后，在它消失前点击。点中加分，漏点和点空都会扣分。</p>
+    </section>
+
+    <section class="game-layout">
+      <aside class="game-panel" aria-label="游戏设置和统计">
+        <label class="field">
+          <span>难度选择</span>
+          <select id="difficultySelect">
+            <option value="practice">练习：0.5 秒 / 1 秒</option>
+            <option value="normal">普通：0.3 秒 / 0.9 秒</option>
+            <option value="hard">困难：0.2 秒 / 0.7 秒</option>
+            <option value="hell">地狱：0.1 秒 / 0.6 秒</option>
+            <option value="extreme">极限：0.05 秒 / 0.5 秒</option>
+          </select>
+        </label>
+
+        <div class="stats-grid">
+          <div class="stat-card">剩余<span id="timeText">30.0s</span></div>
+          <div class="stat-card">得分<span id="scoreText">0</span></div>
+          <div class="stat-card">命中<span id="hitText">0</span></div>
+          <div class="stat-card">漏点<span id="missText">0</span></div>
+          <div class="stat-card">点空<span id="emptyText">0</span></div>
+          <div class="stat-card">命中率<span id="rateText">0%</span></div>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn">开始游戏</button>
+          <button id="restartBtn" class="hidden">重新开始</button>
+        </div>
+      </aside>
+
+      <section id="gameArea" class="game-area" aria-label="游戏区域">
+        <div id="target" class="game-target hidden"></div>
+        <div id="message" class="game-message">选择难度后，点击“开始游戏”</div>
+      </section>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
